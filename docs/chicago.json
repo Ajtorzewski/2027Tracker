@@ -209,6 +209,17 @@
     "jurisdiction": "Chicago-Exec Coun-8"
   },
   {
+    "name": "Yolonda Mack",
+    "office": "alderman",
+    "ward": 8,
+    "cycle": 2027,
+    "status": "",
+    "site": "http://mackhasyourbackward8.com",
+    "donate": "yolonda-mack-1",
+    "stale": false,
+    "jurisdiction": "Chicago-Exec Coun-8"
+  },
+  {
     "name": "Anthony Beale",
     "office": "alderman",
     "ward": 9,
@@ -975,6 +986,17 @@
     "status": "",
     "site": "http://www.mariafor49.org",
     "donate": "mariafor49",
+    "stale": false,
+    "jurisdiction": "Chicago-Exec Coun-49"
+  },
+  {
+    "name": "Peter Normand",
+    "office": "alderman",
+    "ward": 49,
+    "cycle": 2027,
+    "status": "",
+    "site": "http://pjnormandfor49.com",
+    "donate": "peter-normand-1",
     "stale": false,
     "jurisdiction": "Chicago-Exec Coun-49"
   },
